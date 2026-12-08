@@ -1,0 +1,29 @@
+{
+  "project": "Détection de nids-de-poule par CNN — ENISo",
+  "img_size": 224,
+  "classes": [
+    "normal",
+    "pothole"
+  ],
+  "best_model": "mobilenetv2",
+  "target_recall": 0.97,
+  "created": "2026-12-07T23:49:26",
+  "models": {
+    "cnn": {
+      "file": "potholenet_cnn.keras",
+      "display_name": "PotholeNet (CNN from scratch)",
+      "gradcam_layer": "last_conv",
+      "threshold_maintenance": 0.9587845206260681,
+      "test_accuracy": 0.9915730337078652,
+      "test_recall": 0.9972677595628415
+    },
+    "mobilenetv2": {
+      "file": "mobilenetv2_tl.keras",
+      "display_name": "MobileNetV2 (transfer learning)",
+      "gradcam_layer": "out_relu",
+      "threshold_maintenance": 0.8329680562019348,
+      "test_accuracy": 0.9929775280898876,
+      "test_recall": 0.9863387978142076
+    }
+  }
+}
