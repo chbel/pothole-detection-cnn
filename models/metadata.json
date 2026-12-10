@@ -7,23 +7,23 @@
   ],
   "best_model": "mobilenetv2",
   "target_recall": 0.97,
-  "created": "2026-12-07T23:49:26",
+  "created": "2026-12-09T20:35:11",
   "models": {
     "cnn": {
       "file": "potholenet_cnn.keras",
       "display_name": "PotholeNet (CNN from scratch)",
       "gradcam_layer": "last_conv",
-      "threshold_maintenance": 0.9587845206260681,
-      "test_accuracy": 0.9915730337078652,
-      "test_recall": 0.9972677595628415
+      "threshold_maintenance": 0.7744602560997009,
+      "test_accuracy": 0.9776536312849162,
+      "test_recall": 0.9782016348773842
     },
     "mobilenetv2": {
       "file": "mobilenetv2_tl.keras",
       "display_name": "MobileNetV2 (transfer learning)",
       "gradcam_layer": "out_relu",
-      "threshold_maintenance": 0.8329680562019348,
-      "test_accuracy": 0.9929775280898876,
-      "test_recall": 0.9863387978142076
+      "threshold_maintenance": 0.8995904326438904,
+      "test_accuracy": 1.0,
+      "test_recall": 1.0
     }
   }
 }
